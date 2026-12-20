@@ -99,16 +99,20 @@ const Footer = () => {
             </div>
 
             {/* Footer Copyright */}
-            <div className="text-center text-gray-400 font-sans text-xs py-4">
-                © {new Date().getFullYear()} AK Decoration. Developed by {" "}
-                <Link
-                    href={ADMIN_INFO?.devSite}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-400 hover:text-primary transition-colors"
-                >
-                    sajin-cl
-                </Link>
+            <div className="text-center text-gray-400 font-sans text-xs p-4 flex justify-between">
+                <div>
+                    © {new Date().getFullYear()} AK Decoration All rights reserved.
+                </div>
+                <div>
+                    <Link
+                        href={ADMIN_INFO?.devSite}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-primary transition-colors"
+                    >
+                        Maintained by Sajin CL
+                    </Link>
+                </div>
             </div>
 
         </footer>
